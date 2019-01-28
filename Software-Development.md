@@ -2,4 +2,4 @@
 
 ## 1. Compiling, Loading and Executing C# Program
 
-``Console.WriteLine("Hello world")``
+``csharpConsole.WriteLine("Hello world")``
