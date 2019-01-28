@@ -2,4 +2,11 @@
 
 ## 1. Compiling, Loading and Executing C# Program
 
-``csharpConsole.WriteLine("Hello world")``
+``` C#
+using System;
+public class Sum {
+  static void Main(String[] args) {
+  int sum = 0;
+}
+}
+```
